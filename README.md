@@ -12,8 +12,7 @@ Automated UI tests for the **Royal Caribbean** cruise search flow. Built with **
 - Validates **filter accuracy**, **sorting**, and **result integrity**
 - Covers **positive**, **negative**, and **edge** scenarios
 - Configurable via `config.properties` / system properties
-- Maven-based build with standard reports (Surefire) and optional **Allure** reporting
-- Ready for local runs (Eclipse) and CI (GitHub Actions)
+- Maven-based build with standard reports 
 
 ---
 
@@ -23,8 +22,7 @@ Automated UI tests for the **Royal Caribbean** cruise search flow. Built with **
 - **Automation:** Selenium WebDriver 4.x  
 - **Test Runner:** TestNG (or JUnit—choose one and update)  
 - **Design:** Page Object Model (POM), Data-driven tests  
-- **Build:** Maven  
-- **Reports:** Surefire HTML, (optional) Allure
+- **Build:** Maven 
 
 ---
 
@@ -33,6 +31,6 @@ Automated UI tests for the **Royal Caribbean** cruise search flow. Built with **
 - **Java JDK** 11 or 17  
 - **Maven** 3.8+  
 - **Eclipse IDE** (with Maven integration)  
-- A Chrome/Edge browser (and WebDriver—version managed by WebDriverManager if used)
+- A Chrome/Edge browser 
 
 
